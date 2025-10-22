@@ -1,0 +1,16 @@
+# 核心依赖
+openai>=1.51.0
+python-dotenv>=1.0.0
+
+# 向量数据库
+lancedb>=0.9.0
+
+# 文档处理
+pypdf>=4.0.0
+docx2txt>=0.8
+
+# LangChain (可选，如果不需要可以注释掉)
+# langchain>=0.3.0
+# langchain-openai>=0.2.0
+# langchain-community>=0.3.0
+# tiktoken>=0.7.0
